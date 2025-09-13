@@ -1,0 +1,6 @@
+
+import 'package:get/get.dart';
+
+class FriendsController extends GetxController {
+  var following = true.obs;
+}
